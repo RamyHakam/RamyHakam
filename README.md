@@ -16,7 +16,7 @@
 </p>
 
 ### 🚀 About Me  
-🔹  9+ years of experience building **scalable backend systems**  
+🔹  10+ years of experience building **scalable backend systems**  
 🔹 Currently based in **Cologne, Germany 🇩🇪** (originally from Egypt 🇪🇬)  
 🔹 Passionate about **clean architecture, open source, and AI in PHP**  
 
